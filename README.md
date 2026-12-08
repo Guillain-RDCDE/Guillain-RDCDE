@@ -3,6 +3,8 @@
   <img src="assets/banner-light.png" alt="Guillain d’Erceville — Forward Deployed Engineer (AI), Ballast Systems" width="100%">
 </picture>
 
+<p align="center"><a href="https://ko-fi.com/guillainrdcde"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a></p>
+
 I sit in the seat between the people who run a business and the machines it runs on. I take the brief in plain words, from the CEO, and turn it into working systems, in production, with my own hands on the keyboard. Nothing ships that I haven’t checked myself. Before this: ten years in the security press as a reverse engineer, a systematic trading fund I built and ran with real money, and Microsoft France.
 
 <br>
@@ -49,7 +51,3 @@ I publish my dead ends next to my wins. It is the only thing that makes the wins
 **Based in France. Open to a Forward Deployed Engineer role in Suisse romande, with the right team, and to engagements through Ballast Systems.**
 
 [guillain@poulpe.us](mailto:guillain@poulpe.us) · [LinkedIn](https://www.linkedin.com/in/guillain-d-erceville) · [Ballast Systems](https://www.linkedin.com/company/146478074/)
-
----
-
-<p align="center">If this project is useful to you, you can buy me a coffee :)<br><br><a href="https://ko-fi.com/guillainrdcde"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a></p>
